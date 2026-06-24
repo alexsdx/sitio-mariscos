@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Mariscos frescos junto al mar">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F77F00"/>
+      <stop offset="0.55" stop-color="#FCBF49"/>
+      <stop offset="1" stop-color="#FFE2A8"/>
+    </linearGradient>
+    <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2A9D8F"/>
+      <stop offset="1" stop-color="#1d7a6f"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#sky)"/>
+  <circle cx="1250" cy="230" r="110" fill="#fff3d0" opacity="0.85"/>
+  <!-- Mar -->
+  <path d="M0 560 Q 400 520 800 560 T 1600 560 V900 H0 Z" fill="url(#sea)"/>
+  <path d="M0 600 Q 400 565 800 600 T 1600 600 V900 H0 Z" fill="#2A9D8F" opacity="0.5"/>
+  <!-- Reflejos -->
+  <g fill="#bfeae3" opacity="0.5">
+    <rect x="200" y="640" width="120" height="6" rx="3"/>
+    <rect x="520" y="700" width="180" height="6" rx="3"/>
+    <rect x="950" y="660" width="140" height="6" rx="3"/>
+    <rect x="1240" y="720" width="200" height="6" rx="3"/>
+  </g>
+  <!-- Plato de mariscos al frente -->
+  <g transform="translate(800 720)">
+    <ellipse cx="0" cy="40" rx="360" ry="70" fill="#000" opacity="0.12"/>
+    <ellipse cx="0" cy="0" rx="330" ry="120" fill="#ffffff"/>
+    <ellipse cx="0" cy="0" rx="300" ry="105" fill="#FFEFE0"/>
+    <!-- Camarones -->
+    <g fill="#D62828">
+      <path d="M-150-10c0-40 35-60 75-50-15 5-25 18-25 35 0 22 20 40 45 40-30 18-70 8-90-20-3-5-5-10-5-5z"/>
+      <path d="M40-20c20-30 60-35 90-15-18 0-32 12-36 30-4 20 8 40 30 46-34 8-72-12-86-46-2-6 0-10 2-15z"/>
+    </g>
+    <!-- Limón -->
+    <circle cx="160" cy="20" r="34" fill="#FCBF49"/>
+    <circle cx="160" cy="20" r="24" fill="#fde08a"/>
+    <!-- Hojas -->
+    <path d="M-200 30 q40-30 80-10 q-40 30-80 10z" fill="#2A9D8F"/>
+  </g>
+</svg>

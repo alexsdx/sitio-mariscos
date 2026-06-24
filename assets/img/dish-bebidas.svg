@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" role="img" aria-label="Foto de platillo - Bebidas">
+  <rect width="640" height="400" fill="#588157"/>
+  <rect width="640" height="400" fill="#000" opacity="0.04"/>
+  <circle cx="320" cy="175" r="115" fill="#FFEFE0"/>
+  <circle cx="320" cy="175" r="95" fill="#fff"/>
+  <text x="320" y="195" font-family="Segoe UI, sans-serif" font-size="64" text-anchor="middle">🥤</text>
+  <text x="320" y="335" font-family="Segoe UI, sans-serif" font-size="30" font-weight="700" fill="#fff" text-anchor="middle">Bebidas</text>
+</svg>

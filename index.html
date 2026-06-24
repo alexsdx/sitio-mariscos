@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Marisquería La Perla del Golfo | Mariscos frescos en Ciudad Madero</title>
+  <meta name="description" content="Marisquería La Perla del Golfo: mariscos frescos del Golfo de México en el corazón de Ciudad Madero, Tamaulipas. Ceviches, cócteles, pescados y tacos de mar. ¡Te esperamos!">
+  <meta name="theme-color" content="#D62828">
+
+  <!-- Open Graph para compartir en redes -->
+  <meta property="og:type" content="restaurant">
+  <meta property="og:title" content="Marisquería La Perla del Golfo">
+  <meta property="og:description" content="Mariscos frescos del Golfo en el corazón de Ciudad Madero, Tamaulipas.">
+  <meta property="og:image" content="assets/img/hero.svg">
+  <meta property="og:locale" content="es_MX">
+
+  <link rel="icon" type="image/svg+xml" href="assets/img/logo.svg">
+
+  <!-- Google Fonts (con fallback a fuentes del sistema vía CSS) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- ===================== NAVBAR ===================== -->
+  <header class="navbar" id="inicio">
+    <div class="container navbar__inner">
+      <a href="#inicio" class="navbar__brand" aria-label="Inicio - Marisquería La Perla del Golfo">
+        <img src="assets/img/logo.svg" alt="Logo de La Perla del Golfo" width="44" height="44">
+        <span class="navbar__brand-text">La Perla del Golfo</span>
+      </a>
+
+      <button class="navbar__toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="navMenu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="navbar__menu" id="navMenu" aria-label="Navegación principal">
+        <a href="#inicio" class="navbar__link">Inicio</a>
+        <a href="#nosotros" class="navbar__link">Nosotros</a>
+        <a href="#menu" class="navbar__link">Menú</a>
+        <a href="#galeria" class="navbar__link">Galería</a>
+        <a href="#ubicacion" class="navbar__link">Ubicación</a>
+        <a href="#contacto" class="navbar__link">Contacto</a>
+        <a href="#contacto" class="btn btn--primary navbar__cta">Reservar</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ===================== HERO ===================== -->
+  <section class="hero">
+    <div class="hero__overlay"></div>
+    <div class="container hero__content reveal">
+      <p class="hero__eyebrow">Ciudad Madero, Tamaulipas</p>
+      <h1 class="hero__title">Marisquería La Perla del Golfo</h1>
+      <p class="hero__subtitle">Mariscos frescos del Golfo en el corazón de Ciudad Madero.</p>
+      <div class="hero__actions">
+        <a href="#menu" class="btn btn--primary btn--lg">Ver Menú</a>
+        <a href="https://wa.me/528330000000?text=Hola,%20quiero%20reservar%20una%20mesa" class="btn btn--whatsapp btn--lg" target="_blank" rel="noopener">
+          Reservar por WhatsApp
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== NOSOTROS ===================== -->
+  <section class="section" id="nosotros">
+    <div class="container">
+      <header class="section__header reveal">
+        <p class="section__eyebrow">Nuestra casa</p>
+        <h2 class="section__title">Sabor del mar, tradición de Madero</h2>
+        <p class="section__lead">
+          Desde hace más de 20 años servimos los mariscos más frescos de la región. Cada
+          mañana seleccionamos el producto del día directo del Golfo para llevar a tu mesa
+          el auténtico sabor de la costa tamaulipeca.
+        </p>
+      </header>
+
+      <div class="features">
+        <article class="feature reveal">
+          <div class="feature__icon" aria-hidden="true">🦐</div>
+          <h3 class="feature__title">Frescura del día</h3>
+          <p>Producto seleccionado cada mañana directo de los pescadores del Golfo.</p>
+        </article>
+        <article class="feature reveal">
+          <div class="feature__icon" aria-hidden="true">🍲</div>
+          <h3 class="feature__title">Recetas tradicionales</h3>
+          <p>Platillos de familia preparados como se hacen en la costa de toda la vida.</p>
+        </article>
+        <article class="feature reveal">
+          <div class="feature__icon" aria-hidden="true">🎉</div>
+          <h3 class="feature__title">Ambiente familiar</h3>
+          <p>Un lugar alegre y acogedor para disfrutar en familia y con amigos.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== MENÚ ===================== -->
+  <section class="section section--alt" id="menu">
+    <div class="container">
+      <header class="section__header reveal">
+        <p class="section__eyebrow">Nuestra carta</p>
+        <h2 class="section__title">Menú</h2>
+        <p class="section__lead">Precios en pesos mexicanos (MXN). Los platillos pueden variar según la pesca del día.</p>
+      </header>
+
+      <div class="menu__filters reveal" role="tablist" aria-label="Filtrar menú por categoría">
+        <button class="chip chip--active" data-filter="all">Todos</button>
+        <button class="chip" data-filter="entradas">Entradas</button>
+        <button class="chip" data-filter="ceviches">Ceviches y Cócteles</button>
+        <button class="chip" data-filter="fuertes">Platos Fuertes</button>
+        <button class="chip" data-filter="tacos">Tacos de Mar</button>
+        <button class="chip" data-filter="bebidas">Bebidas</button>
+        <button class="chip" data-filter="postres">Postres</button>
+      </div>
+
+      <div class="menu__grid" id="menuGrid">
+        <!-- Entradas -->
+        <article class="dish reveal" data-category="entradas">
+          <img class="dish__img" src="assets/img/dish-entradas.svg" alt="Camarones al ajillo" loading="lazy">
+          <div class="dish__body">
+            <div class="dish__head"><h3 class="dish__name">Camarones al ajillo</h3><span class="dish__price">$185</span></div>
+            <p class="dish__desc">Camarones salteados en mantequilla, ajo y guajillo. Acompañados de pan tostado.</p>
+          </div>
+        </article>
+        <article class="dish reveal" data-category="entradas">
+          <img class="dish__img" src="assets/img/dish-entradas.svg" alt="Ostiones frescos" loading="lazy">
+          <div class="dish__body">
+            <div class="dish__head"><h3 class="dish__name">Ostiones frescos (½ docena)</h3><span class="dish__price">$140</span></div>
+            <p class="dish__desc">Ostiones de la bahía con limón, salsa y galletas saladas.</p>
+          </div>
+        </article>
+        <article class="dish reveal" data-category="entradas">
+          <img class="dish__img" src="assets/img/dish-entradas.svg" alt="Empanadas de camarón" loading="lazy">
+          <div class="dish__body">
+            <div class="dish__head"><h3 class="dish__name">Empanadas de camarón (3 pzas)</h3><span class="dish__price">$110</span></div>
+            <p class="dish__desc">Empanadas doradas rellenas de camarón guisado a la mexicana.</p>
+          </div>
+        </article>
+        <article class="dish reveal" data-category="entradas">
+          <img class="dish__img" src="assets/img/dish-entradas.svg" alt="Aguachile verde" loading="lazy">
+          <div class="dish__body">
+            <div class="dish__head"><h3 class="dish__name">Aguachile verde</h3><span class="dish__price">$175</span></div>
+            <p class="dish__desc">Camarón crudo en salsa de chile serrano, limón, pepino y cebolla morada.</p>
+          </div>
+        </article>
+
+        <!-- Ceviches y Cócteles -->
+        <article class="dish reveal" data-category="ceviches">
+          <img class="dish__img" src="assets/img/dish-ceviches.svg" alt="Ceviche de pescado" loading="lazy">
+          <div class="dish__body">
+            <div class="dish__head"><h3 class="dish__name">Ceviche de pescado</h3><span class="dish__price">$155</span></div>
+            <p class="dish__desc">Pescado fresco marinado en limón con jitomate, cebolla, cilantro y aguacate.</p>
+          </div>
+        </article>
+        <article class="dish reveal" data-category="ceviches">
+          <img class="dish__img" src="assets/img/dish-ceviches.svg" alt="Cóctel de camarón" loading="lazy">
+          <div class="dish__body">
+            <div class="dish__head"><h3 class="dish__name">Cóctel de camarón</h3><span class="dish__price">$165</span></div>
+            <p class="dish__desc">Camarón cocido en salsa de tomate con aguacate, cebolla y cilantro. Chico o grande.</p>
+          </div>
+        </article>
+        <article class="dish reveal" data-category="ceviches">
+          <img class="dish__img" src="assets/img/dish-ceviches.svg" alt="Vuelve a la vida" loading="lazy">
+          <div class="dish__body">
+            <div class="dish__head"><h3 class="dish__name">Vuelve a la vida</h3><span class="dish__price">$210</span></div>
+            <p class="dish__desc">Surtido de camarón, pulpo, ostión y caracol en salsa coctelera.</p>
+          </div>
+        </article>
+        <article class="dish reveal" data-category="ceviches">
+          <img class="dish__img" src="assets/img/dish-ceviches.svg" alt="Tostada de ceviche" loading="lazy">
+          <div class="dish__body">
+            <div class="dish__head"><h3 class="dish__name">Tostada de ceviche</h3><span class="dish__price">$70</span></div>
+            <p class="dish__desc">Tostada crujiente con ceviche del día y aguacate.</p>
+          </div>
+        </article>
+
+        <!-- Platos Fuertes -->
+        <article class="dish reveal" data-category="fuertes">
+          <img class="dish__img" src="assets/img/dish-fuertes.svg" alt="Filete a la veracruzana" loading="lazy">
+          <div class="dish__body">
+            <div class="dish__head"><h3 class="dish__name">Filete a la veracruzana</h3><span class="dish__price">$230</span></div>
+            <p class="dish__desc">Filete de pescado en salsa de jitomate, aceitunas, alcaparras y chile güero.</p>
+          </div>
+        </article>
+        <article class="dish reveal" data-category="fuertes">
+          <img class="dish__img" src="assets/img/dish-fuertes.svg" alt="Mojarra frita" loading="lazy">
+          <div class="dish__body">
+            <div class="dish__head"><h3 class="dish__name">Mojarra frita</h3><span class="dish__price">$215</span></div>
+            <p class="dish__desc">Mojarra entera frita servida con arroz, ensalada y tortillas.</p>
+          </div>
+        </article>
+        <article class="dish reveal" data-category="fuertes">
+          <img class="dish__img" src="assets/img/dish-fuertes.svg" alt="Camarones a la diabla" loading="lazy">
+          <div class="dish__body">
+            <div class="dish__head"><h3 class="dish__name">Camarones a la diabla</h3><span class="dish__price">$245</span></div>
+            <p class="dish__desc">Camarones en salsa picante de chile de árbol. Acompañados de arroz.</p>
+          </div>
+        </article>
+        <article class="dish reveal" data-category="fuertes">
+          <img class="dish__img" src="assets/img/dish-fuertes.svg" alt="Pulpo a las brasas" loading="lazy">
+          <div class="dish__body">
+            <div class="dish__head"><h3 class="dish__name">Pulpo a las brasas</h3><span class="dish__price">$285</span></div>
+            <p class="dish__desc">Pulpo a la parrilla con aceite de oliva, ajo y papas al horno.</p>
+          </div>
+        </article>
+
+        <!-- Tacos de Mar -->
+        <article class="dish reveal" data-category="tacos">
+          <img class="dish__img" src="assets/img/dish-tacos.svg" alt="Tacos de camarón" loading="lazy">
+          <div class="dish__body">
+            <div class="dish__head"><h3 class="dish__name">Tacos de camarón (3 pzas)</h3><span class="dish__price">$130</span></div>
+            <p class="dish__desc">Tortilla de maíz, camarón capeado, col, pico de gallo y salsa cremosa.</p>
+          </div>
+        </article>
+        <article class="dish reveal" data-category="tacos">
+          <img class="dish__img" src="assets/img/dish-tacos.svg" alt="Tacos de pescado" loading="lazy">
+          <div class="dish__body">
+            <div class="dish__head"><h3 class="dish__name">Tacos de pescado (3 pzas)</h3><span class="dish__price">$120</span></div>
+            <p class="dish__desc">Pescado capeado estilo Baja con col, crema de chipotle y limón.</p>
+          </div>
+        </article>
+        <article class="dish reveal" data-category="tacos">
+          <img class="dish__img" src="assets/img/dish-tacos.svg" alt="Tacos gobernador" loading="lazy">
+          <div class="dish__body">
+            <div class="dish__head"><h3 class="dish__name">Tacos gobernador (3 pzas)</h3><span class="dish__price">$150</span></div>
+            <p class="dish__desc">Tortilla dorada con camarón, queso y rajas. ¡Un clásico del norte!</p>
+          </div>
+        </article>
+
+        <!-- Bebidas -->
+        <article class="dish reveal" data-category="bebidas">
+          <img class="dish__img" src="assets/img/dish-bebidas.svg" alt="Agua fresca" loading="lazy">
+          <div class="dish__body">
+            <div class="dish__head"><h3 class="dish__name">Aguas frescas (1 L)</h3><span class="dish__price">$55</span></div>
+            <p class="dish__desc">Horchata, jamaica o limón con chía, hechas en casa.</p>
+          </div>
+        </article>
+        <article class="dish reveal" data-category="bebidas">
+          <img class="dish__img" src="assets/img/dish-bebidas.svg" alt="Michelada" loading="lazy">
+          <div class="dish__body">
+            <div class="dish__head"><h3 class="dish__name">Michelada</h3><span class="dish__price">$75</span></div>
+            <p class="dish__desc">Cerveza preparada con limón, salsas y chamoy en escarchado de Tajín.</p>
+          </div>
+        </article>
+        <article class="dish reveal" data-category="bebidas">
+          <img class="dish__img" src="assets/img/dish-bebidas.svg" alt="Refrescos" loading="lazy">
+          <div class="dish__body">
+            <div class="dish__head"><h3 class="dish__name">Refrescos y cervezas</h3><span class="dish__price">$35</span></div>
+            <p class="dish__desc">Variedad de refrescos embotellados y cervezas nacionales bien frías.</p>
+          </div>
+        </article>
+
+        <!-- Postres -->
+        <article class="dish reveal" data-category="postres">
+          <img class="dish__img" src="assets/img/dish-postres.svg" alt="Flan napolitano" loading="lazy">
+          <div class="dish__body">
+            <div class="dish__head"><h3 class="dish__name">Flan napolitano</h3><span class="dish__price">$60</span></div>
+            <p class="dish__desc">Flan casero suave bañado en caramelo.</p>
+          </div>
+        </article>
+        <article class="dish reveal" data-category="postres">
+          <img class="dish__img" src="assets/img/dish-postres.svg" alt="Pay de limón" loading="lazy">
+          <div class="dish__body">
+            <div class="dish__head"><h3 class="dish__name">Pay de limón</h3><span class="dish__price">$65</span></div>
+            <p class="dish__desc">Pay frío de limón con base de galleta, ¡el favorito de la casa!</p>
+          </div>
+        </article>
+      </div>
+
+      <p class="menu__empty" id="menuEmpty" hidden>No hay platillos en esta categoría.</p>
+    </div>
+  </section>
+
+  <!-- ===================== GALERÍA ===================== -->
+  <section class="section" id="galeria">
+    <div class="container">
+      <header class="section__header reveal">
+        <p class="section__eyebrow">Nuestro ambiente</p>
+        <h2 class="section__title">Galería</h2>
+        <p class="section__lead">Un vistazo a nuestros platillos y a la alegría de comer junto al mar.</p>
+      </header>
+
+      <div class="gallery" id="gallery">
+        <button class="gallery__item reveal" data-src="assets/img/gallery-1.svg" data-caption="Mariscada de la casa">
+          <img src="assets/img/gallery-1.svg" alt="Mariscada de la casa" loading="lazy">
+        </button>
+        <button class="gallery__item reveal" data-src="assets/img/gallery-2.svg" data-caption="Cócteles bien servidos">
+          <img src="assets/img/gallery-2.svg" alt="Cócteles bien servidos" loading="lazy">
+        </button>
+        <button class="gallery__item reveal" data-src="assets/img/gallery-3.svg" data-caption="Pescado fresco a la parrilla">
+          <img src="assets/img/gallery-3.svg" alt="Pescado fresco a la parrilla" loading="lazy">
+        </button>
+        <button class="gallery__item reveal" data-src="assets/img/gallery-4.svg" data-caption="Ambiente familiar">
+          <img src="assets/img/gallery-4.svg" alt="Ambiente familiar" loading="lazy">
+        </button>
+        <button class="gallery__item reveal" data-src="assets/img/gallery-5.svg" data-caption="Tacos de mar">
+          <img src="assets/img/gallery-5.svg" alt="Tacos de mar" loading="lazy">
+        </button>
+        <button class="gallery__item reveal" data-src="assets/img/gallery-6.svg" data-caption="Terraza junto al Golfo">
+          <img src="assets/img/gallery-6.svg" alt="Terraza junto al Golfo" loading="lazy">
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Imagen ampliada" hidden>
+    <button class="lightbox__close" id="lightboxClose" aria-label="Cerrar">&times;</button>
+    <button class="lightbox__nav lightbox__nav--prev" id="lightboxPrev" aria-label="Anterior">&#8249;</button>
+    <figure class="lightbox__figure">
+      <img class="lightbox__img" id="lightboxImg" src="" alt="">
+      <figcaption class="lightbox__caption" id="lightboxCaption"></figcaption>
+    </figure>
+    <button class="lightbox__nav lightbox__nav--next" id="lightboxNext" aria-label="Siguiente">&#8250;</button>
+  </div>
+
+  <!-- ===================== UBICACIÓN ===================== -->
+  <section class="section section--alt" id="ubicacion">
+    <div class="container">
+      <header class="section__header reveal">
+        <p class="section__eyebrow">Visítanos</p>
+        <h2 class="section__title">Ubicación y horarios</h2>
+      </header>
+
+      <div class="location">
+        <div class="location__info reveal">
+          <h3>Dirección</h3>
+          <p>Av. Álvaro Obregón #123, Col. Centro<br>Ciudad Madero, Tamaulipas, C.P. 89400</p>
+
+          <h3>Horarios</h3>
+          <table class="hours">
+            <tbody>
+              <tr><th scope="row">Lunes a Jueves</th><td>11:00 — 20:00</td></tr>
+              <tr><th scope="row">Viernes y Sábado</th><td>11:00 — 22:00</td></tr>
+              <tr><th scope="row">Domingo</th><td>11:00 — 19:00</td></tr>
+            </tbody>
+          </table>
+
+          <a class="btn btn--primary" href="https://www.google.com/maps/search/?api=1&query=Ciudad+Madero+Tamaulipas" target="_blank" rel="noopener">Cómo llegar</a>
+        </div>
+
+        <div class="location__map reveal">
+          <iframe
+            title="Mapa de Ciudad Madero, Tamaulipas"
+            src="https://www.google.com/maps?q=Ciudad+Madero,+Tamaulipas&output=embed"
+            width="100%" height="100%" style="border:0;"
+            allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CONTACTO / RESERVACIONES ===================== -->
+  <section class="section" id="contacto">
+    <div class="container">
+      <header class="section__header reveal">
+        <p class="section__eyebrow">Reservaciones</p>
+        <h2 class="section__title">Reserva tu mesa</h2>
+        <p class="section__lead">Déjanos tus datos y te confirmamos, o escríbenos directo por WhatsApp.</p>
+      </header>
+
+      <div class="contact">
+        <div class="contact__channels reveal">
+          <a class="contact__channel" href="https://wa.me/528330000000?text=Hola,%20quiero%20reservar%20una%20mesa" target="_blank" rel="noopener">
+            <span class="contact__icon" aria-hidden="true">💬</span>
+            <span><strong>WhatsApp</strong><br>+52 833 000 0000</span>
+          </a>
+          <a class="contact__channel" href="tel:+528330000000">
+            <span class="contact__icon" aria-hidden="true">📞</span>
+            <span><strong>Teléfono</strong><br>+52 833 000 0000</span>
+          </a>
+          <a class="contact__channel" href="mailto:contacto@laperladelgolfo.mx">
+            <span class="contact__icon" aria-hidden="true">✉️</span>
+            <span><strong>Correo</strong><br>contacto@laperladelgolfo.mx</span>
+          </a>
+          <div class="contact__social">
+            <a href="#" aria-label="Facebook" target="_blank" rel="noopener">Facebook</a>
+            <a href="#" aria-label="Instagram" target="_blank" rel="noopener">Instagram</a>
+            <a href="#" aria-label="TikTok" target="_blank" rel="noopener">TikTok</a>
+          </div>
+        </div>
+
+        <form class="contact__form reveal" id="reservaForm" novalidate>
+          <div class="field">
+            <label for="nombre">Nombre completo</label>
+            <input type="text" id="nombre" name="nombre" required autocomplete="name">
+            <span class="field__error" data-for="nombre"></span>
+          </div>
+          <div class="field">
+            <label for="telefono">Teléfono</label>
+            <input type="tel" id="telefono" name="telefono" required autocomplete="tel" inputmode="tel">
+            <span class="field__error" data-for="telefono"></span>
+          </div>
+          <div class="field field--row">
+            <div>
+              <label for="fecha">Fecha</label>
+              <input type="date" id="fecha" name="fecha" required>
+              <span class="field__error" data-for="fecha"></span>
+            </div>
+            <div>
+              <label for="personas">Personas</label>
+              <input type="number" id="personas" name="personas" min="1" max="30" value="2" required>
+              <span class="field__error" data-for="personas"></span>
+            </div>
+          </div>
+          <div class="field">
+            <label for="notas">Notas (opcional)</label>
+            <textarea id="notas" name="notas" rows="3" placeholder="Ocasión especial, alergias, etc."></textarea>
+          </div>
+          <button type="submit" class="btn btn--primary btn--lg">Enviar solicitud</button>
+          <p class="contact__note" id="formStatus" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div>
+        <span class="footer__brand">Marisquería La Perla del Golfo</span>
+        <p>Mariscos frescos del Golfo en Ciudad Madero, Tamaulipas.</p>
+      </div>
+      <div>
+        <h4>Horario</h4>
+        <p>Lun–Jue 11–20h · Vie–Sáb 11–22h · Dom 11–19h</p>
+      </div>
+      <div>
+        <h4>Contacto</h4>
+        <p>+52 833 000 0000<br>contacto@laperladelgolfo.mx</p>
+      </div>
+    </div>
+    <p class="footer__copy">© <span id="year"></span> Marisquería La Perla del Golfo. Todos los derechos reservados.</p>
+  </footer>
+
+  <!-- Botón flotante de WhatsApp -->
+  <a class="wa-float" href="https://wa.me/528330000000?text=Hola,%20quiero%20reservar%20una%20mesa" target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp">💬</a>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
